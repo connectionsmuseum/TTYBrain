@@ -5,6 +5,7 @@ from sources import HistorySource
 from sources import ArtSource
 from sources import WeatherSource
 from sources import TutorialSource
+from sources import SipSmsSource
 from dial import Dial
 from decouple import config
 from signal import pause
@@ -17,6 +18,7 @@ class TeletypeController:
     _sources = [
         TutorialSource(),
         NewsSource(),
+        SipSmsSource(),
         HistorySource(),
         WeatherSource(),
         ArtSource(),

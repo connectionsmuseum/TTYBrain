@@ -2,3 +2,4 @@ decouple
 gpiozero
 pyserial
 requests
+websocket-client
