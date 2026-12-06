@@ -60,7 +60,7 @@ class SipSmsSource:
         out = ""
         while self._inbox:
             sender, body = self._inbox.popleft()
-            out += f"FROM {sender}:\n{textwrap.fill(body, width=70)}\n\n"
+            out += f"FROM {sender}: {textwrap.fill(body, width=70)}\n"
         if not out:
             sleep(1)  # nothing new; don't spin the main loop
         return out
